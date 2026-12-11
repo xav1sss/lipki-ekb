@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lipki nails — Маникюр, подология, массаж и брови в Академическом | Сахарова, 39</title>
+  <meta name="description" content="Студия Lipki nails на пр. Академика Сахарова, 39 в Екатеринбурге. Рейтинг 5.0 на 2ГИС (115 отзывов). Маникюр и Smart-педикюр (4 грейда мастеров), подология и титановая нить, BROW DAY по четвергам, массаж за 990 ₽." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F6F4FA;
+      --surface: #FFFFFF;
+      --plum: #2A1F3D;
+      --plum-dk: #1C1429;
+      --lilac: #7652B8;
+      --lilac-lt: #EFE9FA;
+      --mint: #16796F;
+      --mint-lt: #E5F5F2;
+      --ink: #1B1724;
+      --muted: #645D73;
+      --line: #E3DDF0;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Manrope', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 14.5px;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
+    .wrap { max-width: 1220px; margin: 0 auto; padding: 0 20px; }
+
+    /* Festive Holiday Top Notice */
+    .ny-bar {
+      background: linear-gradient(90deg, #2A1F3D 0%, #55358F 100%);
+      color: #fff; font-size: 13px; padding: 10px 16px;
+      display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; text-align: center;
+    }
+    .ny-bar button {
+      border: 1px solid rgba(255,255,255,0.45); background: rgba(255,255,255,0.14); color: #fff;
+      padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 700;
+    }
+    .ny-bar button:hover { background: #fff; color: var(--plum); }
+
+    header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(246, 244, 250, 0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .h-in { display: flex; justify-content: space-between; align-items: center; height: 70px; gap: 16px; }
+    .logo {
+      font-family: 'Bitter', serif; font-size: 25px; font-weight: 600; color: var(--plum);
+      display: inline-flex; align-items: center; gap: 8px;
+    }
+    .logo-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--lilac); }
+    .nav { display: none; gap: 24px; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+    .nav a:hover { color: var(--lilac); }
+    @media (min-width: 860px) { .nav { display: flex; } }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 11px 20px; border-radius: 14px; font-size: 13.5px; font-weight: 700;
+      background: var(--plum); color: #fff; border: 1px solid var(--plum); transition: 0.16s; white-space: nowrap;
+    }
+    .btn:hover { background: var(--lilac); border-color: var(--lilac); }
+    .btn-lilac { background: var(--lilac); border-color: var(--lilac); }
+    .btn-lilac:hover { background: #5E3D9E; border-color: #5E3D9E; }
+    .btn-out { background: var(--surface); color: var(--ink); border-color: var(--line); }
+    .btn-out:hover { border-color: var(--lilac); color: var(--lilac); }
+    .btn-sm { padding: 8px 14px; font-size: 12.5px; border-radius: 10px; }
+
+    /* Studio Hero + Live Deals Strip */
+    .hero { padding: 48px 0 40px; }
+    .hero-panel {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 28px;
+      padding: 36px; display: grid; grid-template-columns: 1fr; gap: 32px; align-items: center;
+    }
+    @media (min-width: 920px) { .hero-panel { grid-template-columns: 1.25fr 0.75fr; padding: 48px; } }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px; padding: 6px 13px; border-radius: 999px;
+      background: var(--lilac-lt); color: var(--lilac); font-size: 12.5px; font-weight: 700; margin-bottom: 16px;
+    }
+    .hero-panel h1 {
+      font-family: 'Bitter', serif; font-size: clamp(32px, 4.6vw, 52px); line-height: 1.08;
+      margin: 0 0 18px; font-weight: 600; color: var(--plum);
+    }
+    .hero-panel p { margin: 0 0 26px; color: var(--muted); font-size: 15.5px; max-width: 540px; }
+
+    .deals-stack { display: flex; flex-direction: column; gap: 12px; }
+    .deal-mini {
+      border-radius: 18px; padding: 18px 20px; border: 1px solid var(--line); background: var(--bg);
+      display: flex; justify-content: space-between; align-items: center; gap: 14px;
+    }
+    .deal-mini.mint { background: var(--mint-lt); border-color: #BFE5DF; }
+    .deal-mini small { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 800; color: var(--lilac); }
+    .deal-mini.mint small { color: var(--mint); }
+    .deal-mini strong { display: block; font-size: 15px; margin-top: 2px; }
+    .deal-price { font-size: 18px; font-weight: 800; color: var(--plum); white-space: nowrap; }
+
+    /* Catalog with Regular / Holiday Mode Switch */
+    .catalog-sec { padding: 24px 0 64px; }
+    .mode-header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 18px;
+    }
+    .mode-switch {
+      display: inline-flex; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 4px;
+    }
+    .mode-btn {
+      padding: 10px 18px; border-radius: 12px; border: none; background: transparent;
+      font-size: 13.5px; font-weight: 700; color: var(--muted); transition: 0.16s;
+    }
+    .mode-btn.active { background: var(--plum); color: #fff; }
+    .mode-btn.ny.active { background: var(--lilac); color: #fff; }
+
+    .search-box { position: relative; flex: 1 1 280px; max-width: 420px; }
+    .search-box input {
+      width: 100%; padding: 12px 36px 12px 16px; border-radius: 14px; border: 1px solid var(--line);
+      background: var(--surface); font-family: inherit; font-size: 14px; outline: none;
+    }
+    .search-box input:focus { border-color: var(--lilac); }
+    .search-box button { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); border: none; background: none; font-size: 18px; color: var(--muted); display: none; }
+    .search-box button.show { display: block; }
+
+    .cat-strip { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 10px; margin-bottom: 12px; }
+    .cat-btn {
+      flex-shrink: 0; padding: 10px 16px; border-radius: 12px; border: 1px solid var(--line);
+      background: var(--surface); font-size: 13.5px; font-weight: 600; color: var(--muted);
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .cat-btn.active { background: var(--plum); border-color: var(--plum); color: #fff; }
+    .cat-btn span.c { font-size: 11.5px; opacity: 0.72; }
+
+    .sub-strip {
+      display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 16px;
+      padding: 10px 14px; background: var(--lilac-lt); border-radius: 14px;
+    }
+    .sub-btn {
+      padding: 7px 14px; border-radius: 10px; border: none; background: transparent;
+      font-size: 13px; font-weight: 700; color: var(--plum);
+    }
+    .sub-btn.active { background: var(--surface); color: var(--lilac); box-shadow: 0 2px 8px rgba(42,31,61,0.08); }
+
+    .table-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 22px; overflow: hidden;
+    }
+    .table-meta {
+      padding: 14px 22px; border-bottom: 1px solid var(--line); background: #FAF8FD;
+      font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; align-items: center;
+    }
+    .row {
+      padding: 17px 22px; border-bottom: 1px solid var(--line);
+      display: grid; grid-template-columns: 1fr; gap: 10px;
+    }
+    @media (min-width: 700px) { .row { grid-template-columns: 1fr auto; gap: 22px; align-items: start; } }
+    .row:last-child { border-bottom: none; }
+    .row:hover { background: #FCFAFF; }
+    .r-tag { display: inline-block; font-size: 11px; font-weight: 700; color: var(--lilac); background: var(--lilac-lt); padding: 2px 8px; border-radius: 6px; margin-bottom: 4px; }
+    .r-title { margin: 0; font-size: 15.5px; font-weight: 700; color: var(--ink); }
+    .r-desc { margin: 5px 0 0; font-size: 13px; color: var(--muted); max-width: 680px; }
+    .r-desc.cl { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .r-more { border: none; background: none; padding: 0; margin-top: 4px; color: var(--lilac); font-size: 12px; font-weight: 700; }
+    .r-right { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+    @media (min-width: 700px) { .r-right { justify-content: flex-end; min-width: 210px; } }
+    .r-price { font-size: 16px; font-weight: 800; color: var(--plum); white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+    /* Podology Clinical Callout */
+    .podo-box {
+      background: var(--mint-lt); border: 1px solid #BFE5DF; border-radius: 26px; padding: 34px;
+      margin-bottom: 44px; display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center;
+    }
+    @media (min-width: 820px) { .podo-box { grid-template-columns: 1.3fr 0.7fr; } }
+    .podo-box h2 { font-family: 'Bitter', serif; font-size: clamp(26px, 3.6vw, 36px); margin: 8px 0 10px; color: #0F4741; }
+    .podo-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .podo-chips span { background: #fff; padding: 6px 12px; border-radius: 10px; font-size: 13px; font-weight: 600; color: #0F4741; }
+
+    /* Contacts */
+    .contact-grid { display: grid; grid-template-columns: 1fr; gap: 18px; padding-bottom: 48px; }
+    @media (min-width: 820px) { .contact-grid { grid-template-columns: 1fr 1fr; } }
+    .c-card { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 30px; }
+    .c-dark { background: var(--plum); border-color: var(--plum); color: #fff; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+
+    footer { padding: 0 0 84px; text-align: center; font-size: 12.5px; color: var(--muted); }
+    @media (min-width: 768px) { footer { padding-bottom: 32px; } }
+    .mob-bar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+      background: rgba(246,244,250,0.96); border-top: 1px solid var(--line); padding: 10px 16px; display: flex; gap: 10px;
+    }
+    .mob-bar .btn { flex: 1; }
+    @media (min-width: 768px) { .mob-bar { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="ny-bar">
+    <span>Открыт предновогодний прайс на <strong>20–31 декабря</strong> (маникюр, педикюр, брови)</span>
+    <button type="button" id="jumpNy">Смотреть новогодний прайс</button>
+  </div>
+
+  <header>
+    <div class="wrap h-in">
+      <a href="#top" class="logo"><span class="logo-dot"></span>Lipki nails</a>
+      <nav class="nav">
+        <a href="#catalog">Прайс (244)</a>
+        <a href="#podology-banner">Подология</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="https://t.me/+79126962634" target="_blank" rel="noopener" class="btn btn-sm">Записаться</a>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div class="hero-panel">
+        <div>
+          <a href="https://2gis.ru/ekaterinburg/firm/70000001083911598" target="_blank" rel="noopener" class="pill">★ 5.0 на 2ГИС · 115 отзывов · пр. Академика Сахарова, 39</a>
+          <h1>Ногти, подология, брови и массаж в Академическом</h1>
+          <p>
+            Четыре грейда мастеров маникюра и Smart-педикюра, отдельный кабинет подолога («Титановая нить», протезирование, онихолизис),
+            BROW DAY каждый четверг, балансирующий массаж и обучение «Макияж для себя».
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <a href="https://t.me/+79126962634" target="_blank" rel="noopener" class="btn">Записаться в Telegram</a>
+            <a href="https://wa.me/79126962634" target="_blank" rel="noopener" class="btn btn-out">WhatsApp</a>
+            <a href="#catalog" class="btn btn-out">Открыть прайс</a>
+          </div>
+        </div>
+
+        <div class="deals-stack">
+          <div class="deal-mini">
+            <div><small>Каждый четверг · BROW DAY</small><strong>Коррекция и окрашивание бровей</strong></div>
+            <span class="deal-price">1 300 ₽</span>
+          </div>
+          <div class="deal-mini mint">
+            <div><small>Знакомство с мастером · 30 мин</small><strong>Массаж лица, баланс тела или лимфодренаж</strong></div>
+            <span class="deal-price" style="color:var(--mint);">990 ₽</span>
+          </div>
+          <div class="deal-mini">
+            <div><small>Кабинет подолога</small><strong>Консультация и осмотр стопы</strong></div>
+            <span class="deal-price">500 ₽</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-sec" id="catalog">
+      <div class="mode-header">
+        <div class="mode-switch" id="modeSwitch">
+          <button type="button" class="mode-btn active" data-mode="regular">Базовый прайс (174)</button>
+          <button type="button" class="mode-btn ny" data-mode="holiday">Новый год 20–31 дек (70)</button>
+        </div>
+
+        <div class="search-box">
+          <input type="search" id="q" placeholder="Поиск: Smart, титановая нить, BROW DAY, IBX, массаж..." autocomplete="off" />
+          <button type="button" id="qClr">×</button>
+        </div>
+      </div>
+
+      <div class="cat-strip" id="catStrip"></div>
+      <div class="sub-strip" id="subStrip" style="display:none;"></div>
+
+      <div class="table-card">
+        <div class="table-meta">
+          <strong id="metaLabel" style="color:var(--ink);"></strong>
+          <span id="metaCount"></span>
+        </div>
+        <div id="rows"></div>
+      </div>
+    </section>
+
+    <section class="podo-box" id="podology-banner">
+      <div>
+        <div style="font-size:11.5px; text-transform:uppercase; letter-spacing:0.14em; color:var(--mint); font-weight:800;">Без боли и хирургии · 22 услуги</div>
+        <h2>Отдельный кабинет подологии в Lipki nails</h2>
+        <p style="margin:0; color:#2C5A55;">Решаем сложные проблемы стоп и ногтей у взрослых и детей: вросшие ногти 1–3 степени, стержневые мозоли, зачистка онихолизиса, протезирование и установка «Титановой нити».</p>
+        <div class="podo-chips">
+          <span>Консультация — 500 ₽</span>
+          <span>Титановая нить — от 1 000 ₽</span>
+          <span>Детский педикюр — 2 000 ₽</span>
+          <span>Зачистка онихолизиса — от 800 ₽</span>
+        </div>
+      </div>
+      <div style="text-align:left;">
+        <button type="button" id="openPodo" class="btn" style="background:var(--mint); border-color:var(--mint); width:100%; margin-bottom:10px;">Смотреть весь прайс подолога</button>
+        <a href="https://t.me/+79126962634" target="_blank" rel="noopener" class="btn btn-out" style="width:100%;">Записаться к подологу</a>
+      </div>
+    </section>
+
+    <section class="contact-grid" id="contacts">
+      <div class="c-card">
+        <div style="font-size:11.5px; text-transform:uppercase; letter-spacing:0.12em; color:var(--lilac); font-weight:800; margin-bottom:8px;">Адрес и контакты</div>
+        <h2 style="font-family:'Bitter', serif; font-size:26px; margin:0 0 14px; color:var(--plum);">пр. Академика Сахарова, 39</h2>
+        <p style="margin:0 0 18px; color:var(--muted);">Екатеринбург, Академический · Тел: <a href="tel:+79126962634" style="color:var(--ink); font-weight:700;">+7 (912) 696-26-34</a></p>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <a href="https://t.me/lipkinailsekb" target="_blank" rel="noopener" class="btn btn-out btn-sm">Канал @lipkinailsekb</a>
+          <a href="https://t.me/+79126962634" target="_blank" rel="noopener" class="btn btn-out btn-sm">Личка Telegram</a>
+          <a href="https://wa.me/79126962634" target="_blank" rel="noopener" class="btn btn-out btn-sm">WhatsApp</a>
+          <a href="https://2gis.ru/ekaterinburg/firm/70000001083911598" target="_blank" rel="noopener" class="btn btn-out btn-sm">2ГИС (5.0 ★)</a>
+        </div>
+      </div>
+
+      <div class="c-card c-dark">
+        <div>
+          <div style="font-size:11.5px; text-transform:uppercase; letter-spacing:0.12em; color:#CBB7F5; font-weight:800; margin-bottom:8px;">Быстрая запись</div>
+          <h2 style="font-family:'Bitter', serif; font-size:26px; margin:0 0 10px; color:#fff;">Подберём мастера нужного грейда и удобное окно</h2>
+          <p style="margin:0; color:rgba(255,255,255,0.75);">Напишите нам в Telegram или WhatsApp — запишем на маникюр, Smart-педикюр, подологию, BROW DAY или пробный массаж за 990 ₽.</p>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+          <a href="https://t.me/+79126962634" target="_blank" rel="noopener" class="btn btn-lilac">Написать в Telegram</a>
+          <a href="https://wa.me/79126962634" target="_blank" rel="noopener" class="btn" style="background:rgba(255,255,255,0.14); border-color:transparent;">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>© Lipki nails · Екатеринбург, пр. Академика Сахарова, 39 · 5.0 ★ на 2ГИС (115 отзывов)</footer>
+  </main>
+
+  <div class="mob-bar">
+    <a href="tel:+79126962634" class="btn btn-out btn-sm">Позвонить</a>
+    <a href="https://t.me/+79126962634" target="_blank" rel="noopener" class="btn btn-sm">Записаться в TG</a>
+  </div>
+
+  <script>
+    const DATA = { regular: [{"id": "manicure", "name": "Маникюр", "subs": [{"id": "m", "label": "Мастер", "items": [{"title": "Маникюр без покрытия", "desc": "Комбинированный маникюр, придание ровной формы, полировка пластины, чтобы сделать их более гладкими, блестящими. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. * снятие гель-лака или другого покрытия в стоимость не входит и оплачивается отдельно при необходимости", "price": "1 500 ₽"}, {"title": "Маникюр с покрытием гель-лак", "desc": "Комбинированный маникюр с однотонным покрытием гель-лака. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит стоимость", "price": "2 300 ₽"}, {"title": "Маникюр с укреплением гелем", "desc": "Комбинированный маникюр с однотонным покрытием гель лака и укрепление гелем. Укрепление отлично помогает слоящимся и хрупким ногтям, возвращая им презентабельный и достойный внешний вид. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит в стоимость", "price": "2 700 ₽"}, {"title": "Маникюр с покрытием френч/лунный", "desc": "Комбинированный маникюр с однотонным покрытием гель лака, свободный край при этом подчеркивается насыщенным цветом с границей по линии улыбки. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит в стоимость.", "price": "2 600 ₽"}, {"title": "Коррекция наращивания (1-3ед)", "desc": "· Восстановление формы, архитектуры и покрытия ранее наращенных ногтей. Процедура включает: - Аппаратный или комбинированный маникюр, коррекция формы и длины, донаращивание до 2х ногтей, опил, выравнивание и покрытие гель-лаком. В конце процедуры увлажнение кожи рук и кутикулы маслом/кремом и легкий массаж. Важно: В случае поломки 5-ти и более ногтей, выполняется полное перенаращивание ногтей и считается по прайсу услуги наращивание ногтей. Коррекция наращивания выполняется не более 2-3х раз после наращивания.", "price": "3 300 ₽"}, {"title": "Японский маникюр", "desc": "Перед данным комплексом требуется снять покрытие за 1-2 недели. Комплекс, направленный на интенсивный уход за ногтевой пластиной. Состоит из двух основных действующих средств: минеральной Пасты и Пудры на основе пчелиного воска, которые втираются в ногтевую пластину с помощью полировочного блока из качественной телячьей кожи - Кичина. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит в стоимость", "price": "2 000 ₽"}, {"title": "Мужской маникюр", "desc": "", "price": "1 600 ₽"}, {"title": "Мужской маникюр с покрытием", "desc": "Мужской маникюр с покрытием гель лак – это услуга, направленная на аккуратный уход за ногтями и кожей рук мужчин с добавлением покрытия когтевой пластины (цвет, дизайны, прозрачное покрытие). В процессе процедуры ногти подстригаются и формируются, а кутикулы обрабатываются с особой осторожностью. Уделяется внимание и увлажнению кожи рук, чтобы обеспечить комфорт и здоровье. Этот маникюр идеально подходит для мужчин, которые ценят ухоженный вид своих рук. Результат – аккуратные и ухоженные ногти, а также ощущение свежести и комфорта.", "price": "2 300 ₽"}, {"title": "Детский маникюр (до 10 лет)", "desc": "Бережная процедура для детей (до 10 лет), учитывающая особенности детской кожи и ногтей. Включает: Опил формы, удаление заусенцев, покрытие безопасным лаком: прозрачным или цветным (по выбору), увлажнение кожи рук и кутикулы маслом/кремом и легкий массаж. Процедура без использования острых режущих инструментов и аппарата.", "price": "500 ₽"}, {"title": "Наращивание 1 ноготь", "desc": "", "price": "200 ₽"}, {"title": "Восстановление архитектуры, поднятие клюющих, исправление скрученных ногтей гелем/акригелем", "desc": "", "price": "600 ₽"}]}, {"id": "top", "label": "ТОП-мастер", "items": [{"title": "Маникюр без покрытия", "desc": "Комбинированный маникюр, придание ровной формы, полировка пластины, чтобы сделать их более гладкими, блестящими. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. * снятие гель-лака или другого покрытия в стоимость не входит и оплачивается отдельно при необходимости", "price": "1 700 ₽"}, {"title": "Маникюр с покрытием гель-лак", "desc": "Комбинированный маникюр с однотонным покрытием гель лака. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит в стоимость", "price": "2 500 ₽"}, {"title": "Маникюр с укреплением гелем", "desc": "Комбинированный маникюр с однотонным покрытием гель лака и укрепление гелем. Укрепление отлично помогает слоящимся и хрупким ногтям, возвращая им презентабельный и достойный внешний вид. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит в стоимость", "price": "2 900 ₽"}, {"title": "Маникюр с покрытием френч/лунный", "desc": "Комбинированный маникюр с однотонным покрытием гель лака, свободный край при этом подчеркивается насыщенным цветом с границей по линии улыбки. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит в стоимость.", "price": "2 800 ₽"}, {"title": "Японский маникюр Masura", "desc": "Перед данным комплексом требуется снять покрытие за 1-2 недели. Комплекс, направленный на интенсивный уход за ногтевой пластиной. Состоит из двух основных действующих средств: минеральной Пасты и Пудры на основе пчелиного воска, которые втираются в ногтевую пластину с помощью полировочного блока из качественной телячьей кожи - Кичина. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит в стоимость", "price": "2 200 ₽"}, {"title": "Детский маникюр (до 10 лет)", "desc": "Бережная процедура для детей (до 10 лет), учитывающая особенности детской кожи и ногтей. Включает: Опил формы, удаление заусенцев, покрытие безопасным лаком: прозрачным или цветным (по выбору), увлажнение кожи рук и кутикулы маслом/кремом и легкий массаж. Процедура без использования острых режущих инструментов и аппарата!", "price": "700 ₽"}, {"title": "Мужской маникюр", "desc": "Мужской маникюр без покрытия – это услуга, направленная на аккуратный уход за ногтями и кожей рук мужчин. В процессе процедуры ногти подстригаются и формируются, а кутикулы обрабатываются с особой осторожностью. Уделяется внимание и увлажнению кожи рук, чтобы обеспечить комфорт и здоровье. Этот маникюр идеально подходит для мужчин, которые ценят ухоженный вид своих рук, но не хотят использовать лаки или покрытия. Результат – аккуратные и ухоженные ногти, а также ощущение свежести и комфорта.", "price": "1 800 ₽"}, {"title": "Маникюр с наращиванием ногтей (Средняя длина)", "desc": "Создание идеальной формы и длины с помощью геля. Процедура включает: - Аппаратный или комбинированный маникюр, моделирование ногтевой пластины с помощью форм, восстановление архитектуры, выравнивание и покрытие гель-лаком. Увлажнение кожи рук и кутикулы маслом/кремом и легкий массаж. Форма и длина выбираются индивидуально.", "price": "3 900 ₽"}, {"title": "Маникюр с коррекцией наращивания (1-3ед)", "desc": "· Восстановление формы, архитектуры и покрытия ранее наращенных ногтей. Процедура включает: - Аппаратный или комбинированный маникюр, коррекция формы и длины, донаращивание до 2х ногтей, опил, выравнивание и покрытие гель-лаком. В конце процедуры увлажнение кожи рук и кутикулы маслом/кремом и легкий массаж. Важно: В случае поломки 5-ти и более ногтей, выполняется полное перенаращивание ногтей и считается по прайсу услуги наращивание ногтей. Коррекция наращивания выполняется не более 2-3х раз после наращивания.", "price": "3 500 ₽"}, {"title": "Мужской маникюр с покрытием гель-лак", "desc": "Мужской маникюр с покрытием гель лак – это услуга, направленная на аккуратный уход за ногтями и кожей рук мужчин с добавлением покрытия когтевой пластины (цвет, дизайны, прозрачное покрытие). В процессе процедуры ногти подстригаются и формируются, а кутикулы обрабатываются с особой осторожностью. Уделяется внимание и увлажнению кожи рук, чтобы обеспечить комфорт и здоровье. Этот маникюр идеально подходит для мужчин, которые ценят ухоженный вид своих рук. Результат – аккуратные и ухоженные ногти, а также ощущение свежести и комфорта.", "price": "2 500 ₽"}]}, {"id": "lead", "label": "Ведущий", "items": [{"title": "Маникюр без покрытия", "desc": "Комбинированный маникюр, придание ровной формы, полировка пластины, чтобы сделать их более гладкими, блестящими. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. * снятие гель-лака или другого покрытия в стоимость не входит и оплачивается отдельно при необходимости", "price": "1 800 ₽"}, {"title": "Маникюр с покрытием гель-лак", "desc": "Комбинированный маникюр с однотонным покрытием гель лака. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит в стоимость", "price": "2 600 ₽"}, {"title": "Маникюр с укреплением гелем", "desc": "Комбинированный маникюр с однотонным покрытием гель лака и укрепление гелем. Укрепление отлично помогает слоящимся и хрупким ногтям, возвращая им презентабельный и достойный внешний вид. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. снятие покрытия входит в стоимость", "price": "3 000 ₽"}, {"title": "Маникюр с покрытием френч/лунный", "desc": "Комбинированный маникюр с однотонным покрытием гель лака, свободный край при этом подчеркивается насыщенным цветом с границей по линии улыбки. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит в стоимость.", "price": "2 900 ₽"}, {"title": "Японский маникюр", "desc": "Перед данным комплексом требуется снять покрытие за 1-2 недели. Комплекс, направленный на интенсивный уход за ногтевой пластиной. Состоит из двух основных действующих средств: минеральной Пасты и Пудры на основе пчелиного воска, которые втираются в ногтевую пластину с помощью полировочного блока из качественной телячьей кожи - Кичина. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит в стоимость", "price": "2 300 ₽"}, {"title": "Детский маникюр", "desc": "Бережная процедура для детей (до 10 лет), учитывающая особенности детской кожи и ногтей. Включает: Опил формы, удаление заусенцев, покрытие безопасным лаком: прозрачным или цветным (по выбору), увлажнение кожи рук и кутикулы маслом/кремом и легкий массаж. Процедура без использования острых режущих инструментов и аппарата!", "price": "800 ₽"}, {"title": "Мужской маникюр", "desc": "Мужской маникюр без покрытия – это услуга, направленная на аккуратный уход за ногтями и кожей рук мужчин. В процессе процедуры ногти подстригаются и формируются, а кутикулы обрабатываются с особой осторожностью. Уделяется внимание и увлажнению кожи рук, чтобы обеспечить комфорт и здоровье. Этот маникюр идеально подходит для мужчин, которые ценят ухоженный вид своих рук, но не хотят использовать лаки или покрытия. Результат – аккуратные и ухоженные ногти, а также ощущение свежести и комфорта.", "price": "1 900 ₽"}, {"title": "Мужской маникюр с покрытием гель-лак", "desc": "Мужской маникюр с покрытием гель лак – это услуга, направленная на аккуратный уход за ногтями и кожей рук мужчин с добавлением покрытия когтевой пластины (цвет, дизайны, прозрачное покрытие). В процессе процедуры ногти подстригаются и формируются, а кутикулы обрабатываются с особой осторожностью. Уделяется внимание и увлажнению кожи рук, чтобы обеспечить комфорт и здоровье. Этот маникюр идеально подходит для мужчин, которые ценят ухоженный вид своих рук. Результат – аккуратные и ухоженные ногти, а также ощущение свежести и комфорта.", "price": "2 600 ₽"}, {"title": "Маникюр «голые» ногти", "desc": "Маникюр с покрытием в натуральном оттенке, которое практически незаметно на ногтях. Создаёт эффект идеально ухоженных натуральных ногтей без видимого покрытия.", "price": "2 900 ₽"}]}, {"id": "vip", "label": "ВИП-мастер", "items": [{"title": "Маникюр без покрытия", "desc": "Комбинированный маникюр, придание ровной формы, полировка пластины, чтобы сделать их более гладкими, блестящими. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. * снятие гель-лака или другого покрытия в стоимость не входит и оплачивается отдельно при необходимости", "price": "1 900 ₽"}, {"title": "Маникюр с покрытием гель-лак", "desc": "Комбинированный маникюр с однотонным покрытием гель-лака. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит в стоимость", "price": "2 700 ₽"}, {"title": "Маникюр с укреплением гелем", "desc": "Комбинированный маникюр с однотонным покрытием гель лака и укрепление гелем. Укрепление отлично помогает слоящимся и хрупким ногтям, возвращая им презентабельный и достойный внешний вид. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит в стоимость", "price": "3 100 ₽"}, {"title": "Маникюр с покрытием френч/лунный", "desc": "Комбинированный маникюр с покрытием гель-лака, свободный край при этом подчеркивается насыщенным цветом с границей по линии улыбки. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит в стоимость.", "price": "3 000 ₽"}, {"title": "Мужской маникюр", "desc": "Мужской маникюр без покрытия – это услуга, направленная на аккуратный уход за ногтями и кожей рук мужчин. В процессе процедуры ногти подстригаются и формируются, а кутикулы обрабатываются с особой осторожностью. Уделяется внимание и увлажнению кожи рук, чтобы обеспечить комфорт и здоровье. Этот маникюр идеально подходит для мужчин, которые ценят ухоженный вид своих рук, но не хотят использовать лаки или покрытия. Результат – аккуратные и ухоженные ногти, а также ощущение свежести и комфорта.", "price": "2 000 ₽"}, {"title": "Японский маникюр", "desc": "Перед данным комплексом требуется снять покрытие за 1-2 недели. Комплекс, направленный на интенсивный уход за ногтевой пластиной. Состоит из двух основных действующих средств: минеральной Пасты и Пудры на основе пчелиного воска, которые втираются в ногтевую пластину с помощью полировочного блока из качественной телячьей кожи - Кичина. Завершается процедура нанесением обогащенного масла и легким массажем рук с ароматизированным лосьоном от IQ. *снятие покрытия входит в стоимость", "price": "2 400 ₽"}, {"title": "Детский маникюр (до 10 лет)", "desc": "", "price": "900 ₽"}, {"title": "Маникюр с наращиванием ногтей (Средняя длина)", "desc": "Создание идеальной формы и длины с помощью геля. Процедура включает: - Аппаратный или комбинированный маникюр, моделирование ногтевой пластины с помощью форм, восстановление архитектуры, выравнивание и покрытие гель-лаком. Увлажнение кожи рук и кутикулы маслом/кремом и легкий массаж. Форма и длина выбираются индивидуально.", "price": "4 100 ₽"}, {"title": "Маникюр с наращиванием ногтей (Экстра длина)", "desc": "Создание идеальной формы и длины с помощью геля. Процедура включает: - Аппаратный или комбинированный маникюр, моделирование ногтевой пластины с помощью форм, восстановление архитектуры, выравнивание и покрытие гель-лаком. Увлажнение кожи рук и кутикулы маслом/кремом и легкий массаж. Форма и длина выбираются индивидуально", "price": "4 400 ₽"}, {"title": "Маникюр с коррекцией наращивания", "desc": "· Восстановление формы, архитектуры и покрытия ранее наращенных ногтей. Процедура включает: - Аппаратный или комбинированный маникюр, коррекция формы и длины, донаращивание до 2х ногтей, опил, выравнивание и покрытие гель-лаком. В конце процедуры увлажнение кожи рук и кутикулы маслом/кремом и легкий массаж. Важно: В случае поломки 5-ти и более ногтей, выполняется полное перенаращивание ногтей и считается по прайсу услуги наращивание ногтей. Коррекция наращивания выполняется не более 2-3х раз после наращивания.", "price": "3 700 ₽"}]}, {"id": "extra", "label": "Доп. услуги", "items": [{"title": "Покрытие гель-лак френч (дополнительно к педикюру, наращиванию", "desc": "", "price": "300 ₽"}, {"title": "Укрепление акриловой пудрой", "desc": "", "price": "300 ₽"}, {"title": "Укрепление гелем", "desc": "", "price": "400 ₽"}, {"title": "Восстановление архитектуры ногтей гелем/акригелем", "desc": "", "price": "600 ₽"}, {"title": "Кошачий глаз", "desc": "", "price": "300 ₽"}, {"title": "Покрытие лаком IQ", "desc": "", "price": "300 ₽"}, {"title": "ibx-система", "desc": "Что дает IBX System? ✔ Укрепление натуральных ногтей ✔ Восстановление после гель-лака ✔ Защита от расслоения и ломкости ✔ Улучшение структуры ногтевой пластины", "price": "700 ₽"}, {"title": "Лечебное покрытие", "desc": "", "price": "300 ₽"}, {"title": "Уход за руками SPA SYSTEM", "desc": "Бережный уход за кожей рук, направленный на глубокое питание и восстановление эпидермиса. SPA SYSTEM состоит из 3х этапов: 1. Скрабируем кожу рук 2. Наносим крем маску 3. Надеваем специальные перчатки для достижения лучшего эффекта *если вы хотите добавить спа комплекс к маникюру или педикюру - просто подпишите комментарий к записи «ДОБАВИТЬ СПА»", "price": "450 ₽"}, {"title": "Дизайн (цена указана за один ноготок от 50р)", "desc": "", "price": "50 ₽"}, {"title": "Снятие акригеля/нарощенных", "desc": "- услуга предоставляется дополнительно к маникюру/японскому маникюру/наращиванию ногтей", "price": "400 ₽"}, {"title": "Снятие гель-лака без дальнейшего покрытия и маникюра/педикюра + опил формы", "desc": "", "price": "600 ₽"}, {"title": "Наращивание (1 ноготь)", "desc": "", "price": "200 ₽"}, {"title": "Скрытый френч", "desc": "Новый трендовый дизайн Скрытый френч - это френч под гелем, он может быть разного цвета, как белым так и цветным, выглядит очень эстетично и необычно", "price": "300 ₽"}]}]}, {"id": "pedicure", "name": "Педикюр", "subs": [{"id": "m", "label": "Мастер", "items": [{"title": "Smart-педикюр с покрытием", "desc": "Обработка пяточек и пальчиков. Выполняется с помощью сменных файлов различной абразивности и специальной насадки — smart-диска, покрытие гель лак. *снятие покрытия входит в стоимость", "price": "3 000 ₽"}, {"title": "Smart-педикюр без покрытия", "desc": "Обработка пяточек и пальчиков без покрытия. Выполняется с помощью сменных файлов различной абразивности и специальной насадки — smart-диска. *снятие покрытия оплачивается дополнительно", "price": "2 600 ₽"}, {"title": "Express-педикюр с покрытием (без обработки стоп)", "desc": "Включает в себя придание формы, комбинированная обработка кутикулы, гигиеническая чистка, покрытие гель лак. *снятие покрытия входит в стоимость", "price": "2 400 ₽"}, {"title": "Express-педикюр без покрытия (без обработки стоп)", "desc": "Включает в себя придание формы, комбинированная обработка кутикулы, гигиеническая чистка. *снятие покрытия входит в стоимость", "price": "1 800 ₽"}, {"title": "Японский педикюр с обработкой стопы", "desc": "Состоит из двух основных действующих средств: минеральной Пасты и Пудры на основе пчелиного воска, которые втираются в ногтевую пластину с помощью полировочного блока из качественной телячьей кожи - Кичина. Обработка стопы", "price": "2 800 ₽"}, {"title": "Японский педикюр без обработки стопы", "desc": "Состоит из двух основных действующих средств: минеральной Пасты и Пудры на основе пчелиного воска, которые втираются в ногтевую пластину с помощью полировочного блока из качественной телячьей кожи - Кичина. Без обработки стопы", "price": "2 100 ₽"}, {"title": "Мужской педикюр с обработкой стопы", "desc": "Мужской педикюр с обработкой стопы – это комплексная процедура, направленная на глубокий уход за ногами. В ходе сеанса выполняется обработка стоп, включая удаление ороговевшей кожи и уход за сухими участками, что обеспечивает гладкость и комфорт. Ногти ног аккуратно подстригаются, придается форма и удаляются кутикулы. Также включен массаж стоп, способствующий расслаблению и улучшению кровообращения. Используемые средства разработаны с учетом мужских потребностей и помогают поддерживать здоровье кожи. Эта процедура идеально подходит для мужчин, желающих заботиться о своих ногах и наслаждаться ощущением легкости и свежести.", "price": "2 700 ₽"}, {"title": "Мужской педикюр без обработки стопы", "desc": "Мужской педикюр без обработки стопы – это услуга, направленная на уход за ногами и ногтями мужчин, без глубокого ухода за стопами. В процессе процедуры ногти аккуратно подстригаются и придаются им ухоженная форма, удаляются кутикулы, а также проводится легкий массаж для расслабления. Используются специальные мужские средства, которые ухаживают за кожей и ногтями, придавая им здоровье и ухоженный вид. Эта процедура идеально подходит для мужчин, стремящихся поддерживать свои ноги в порядке, ценящих комфорт и эстетику без навязчивой обработки стоп.", "price": "1 800 ₽"}, {"title": "Обработка стоп", "desc": "Полная обработка стопы, выполняется с помощью сменных файлов различной абразивности и специальной насадки — smart-диска.", "price": "1 300 ₽"}, {"title": "Мини Spa - ритуал с массажной свечей", "desc": "Натуральный состав, не содержит воск/парафин. Эффект от использования свечей: разглаживание морщин, интенсивно увлажняют кожу.Способствует устранению шелушения и сухости.", "price": "350 ₽"}]}, {"id": "top", "label": "ТОП-мастер", "items": [{"title": "Smart-педикюр с покрытием гель-лак", "desc": "Обработка пяточек и пальчиков. Выполняется с помощью сменных файлов различной абразивности и специальной насадки — smart-диска, покрытие гель лак. *снятие покрытия входит в стоимость", "price": "3 200 ₽"}, {"title": "Smart-педикюр без покрытия", "desc": "Обработка пяточек и пальчиков без покрытия. Выполняется с помощью сменных файлов различной абразивности и специальной насадки — smart-диска. *снятие покрытия оплачивается дополнительно", "price": "2 800 ₽"}, {"title": "Express - педикюр с покрытием (без обработки стоп)", "desc": "Включает в себя придание формы, комбинированная обработка кутикулы, гигиеническая чистка, покрытие гель лак. *снятие покрытия входит в стоимость", "price": "2 600 ₽"}, {"title": "Express - педикюр без покрытия (без обработки стоп)", "desc": "Включает в себя придание формы, комбинированная обработка кутикулы, гигиеническая чистка. *снятие покрытия входит в стоимость", "price": "2 000 ₽"}, {"title": "Японский педикюр без обработки стопы", "desc": "Японский педикюр без обработки стопы – это эстетическая процедура, сосредоточенная на уходе за ногтями и ногами. В процессе используются специальные японские техники, которые помогают придать ногтям идеальную форму и блеск. Также применяются натуральные состава, такие как масла и бальзамы, для увлажнения кожи. Несмотря на отсутствие обработки стоп, процедура обеспечивает ухоженный внешний вид ногтей и дарит ощущение свежести и комфорта. Это идеальный выбор для тех, кто хочет подчеркнуть красоту своих ног, не прибегая к глубокой обработке стоп.", "price": "2 300 ₽"}, {"title": "Японский педикюр с обработкой стопы", "desc": "Японский педикюр – это уникальная процедура, которая сочетает в себе уход за ногами и эстетические моменты. В ходе процедуры проводится глубокая обработка стоп, включая удаление ороговевшей кожи, частичек пыли и загрязнений. Используются натуральные японские средства, такие как экстракты растений и масла, которые питают и увлажняют кожу. Педикюр включает в себя массаж стоп, что способствует расслаблению и улучшению кровообращения. Результатом является не только ухоженный вид ног, но и общее ощущение комфорта и легкости.", "price": "3 000 ₽"}, {"title": "Мужской педикюр с обработкой стопы", "desc": "Мужской педикюр с обработкой стопы – это комплексная процедура, направленная на глубокий уход за ногами. В ходе сеанса выполняется обработка стоп, включая удаление ороговевшей кожи и уход за сухими участками, что обеспечивает гладкость и комфорт. Ногти ног аккуратно подстригаются, придается форма и удаляются кутикулы. Также включен массаж стоп, способствующий расслаблению и улучшению кровообращения. Используемые средства разработаны с учетом мужских потребностей и помогают поддерживать здоровье кожи. Эта процедура идеально подходит для мужчин, желающих заботиться о своих ногах и наслаждаться ощущением легкости и свежести.", "price": "2 900 ₽"}, {"title": "Мужской педикюр без обработки стопы", "desc": "Мужской педикюр без обработки стопы – это услуга, направленная на уход за ногами и ногтями мужчин, без глубокого ухода за стопами. В процессе процедуры ногти аккуратно подстригаются и придаются им ухоженная форма, удаляются кутикулы, а также проводится легкий массаж для расслабления. Используются специальные мужские средства, которые ухаживают за кожей и ногтями, придавая им здоровье и ухоженный вид. Эта процедура идеально подходит для мужчин, стремящихся поддерживать свои ноги в порядке, ценящих комфорт и эстетику без навязчивой обработки стоп.", "price": "2 000 ₽"}, {"title": "Обработка стоп", "desc": "Полная обработка стопы, выполняется с помощью сменных файлов различной абразивности и специальной насадки — smart-диска либо колпачка.", "price": "1 500 ₽"}, {"title": "Мини Spa - ритуал с массажной свечей", "desc": "Натуральный состав, не содержит воск/парафин. Эффект от использования свечей: разглаживание морщин, интенсивно увлажняют кожу.Способствует устранению шелушения и сухости.", "price": "350 ₽"}]}, {"id": "lead", "label": "Ведущий", "items": [{"title": "Smart-педикюр с покрытием гель-лак", "desc": "Обработка пяточек и пальчиков. Выполняется с помощью сменных файлов различной абразивности и специальной насадки — smart-диска, покрытие гель лак. *снятие покрытия входит в стоимость", "price": "3 300 ₽"}, {"title": "Smart-педикюр без покрытия", "desc": "Обработка пяточек и пальчиков без покрытия. Выполняется с помощью сменных файлов различной абразивности и специальной насадки — smart-диска. *снятие покрытия оплачивается дополнительно", "price": "2 900 ₽"}, {"title": "Express - педикюр с покрытием (без обработки стоп)", "desc": "Включает в себя придание формы, комбинированная обработка кутикулы, гигиеническая чистка, покрытие гель лак. *снятие покрытия входит в стоимость", "price": "2 700 ₽"}, {"title": "Express - педикюр без покрытия (без обработки стоп)", "desc": "Включает в себя придание формы, комбинированная обработка кутикулы, гигиеническая чистка. *снятие покрытия входит в стоимость", "price": "2 100 ₽"}, {"title": "Японский педикюр без обработки стопы", "desc": "Японский педикюр без обработки стопы – это эстетическая процедура, сосредоточенная на уходе за ногтями и ногами. В процессе используются специальные японские техники, которые помогают придать ногтям идеальную форму и блеск. Также применяются натуральные состава, такие как масла и бальзамы, для увлажнения кожи. Несмотря на отсутствие обработки стоп, процедура обеспечивает ухоженный внешний вид ногтей и дарит ощущение свежести и комфорта. Это идеальный выбор для тех, кто хочет подчеркнуть красоту своих ног, не прибегая к глубокой обработке стоп.", "price": "2 400 ₽"}, {"title": "Японский педикюр с обработкой стопы", "desc": "Японский педикюр – это уникальная процедура, которая сочетает в себе уход за ногами и эстетические моменты. В ходе процедуры проводится глубокая обработка стоп, включая удаление ороговевшей кожи, частичек пыли и загрязнений. Используются натуральные японские средства, такие как экстракты растений и масла, которые питают и увлажняют кожу. Педикюр включает в себя массаж стоп, что способствует расслаблению и улучшению кровообращения. Результатом является не только ухоженный вид ног, но и общее ощущение комфорта и легкости.", "price": "3 100 ₽"}, {"title": "Мужской педикюр с обработкой стопы", "desc": "Мужской педикюр с обработкой стопы – это комплексная процедура, направленная на глубокий уход за ногами. В ходе сеанса выполняется обработка стоп, включая удаление ороговевшей кожи и уход за сухими участками, что обеспечивает гладкость и комфорт. Ногти ног аккуратно подстригаются, придается форма и удаляются кутикулы. Также включен массаж стоп, способствующий расслаблению и улучшению кровообращения. Используемые средства разработаны с учетом мужских потребностей и помогают поддерживать здоровье кожи. Эта процедура идеально подходит для мужчин, желающих заботиться о своих ногах и наслаждаться ощущением легкости и свежести.", "price": "3 000 ₽"}, {"title": "Мужской педикюр без обработки стопы", "desc": "Мужской педикюр без обработки стопы – это услуга, направленная на уход за ногами и ногтями мужчин, без глубокого ухода за стопами. В процессе процедуры ногти аккуратно подстригаются и придаются им ухоженная форма, удаляются кутикулы, а также проводится легкий массаж для расслабления. Используются специальные мужские средства, которые ухаживают за кожей и ногтями, придавая им здоровье и ухоженный вид. Эта процедура идеально подходит для мужчин, стремящихся поддерживать свои ноги в порядке, ценящих комфорт и эстетику без навязчивой обработки стоп.", "price": "2 100 ₽"}, {"title": "Обработка стоп", "desc": "Полная обработка стопы, выполняется с помощью сменных файлов различной абразивности и специальной насадки — smart-диска либо колпачка.", "price": "1 600 ₽"}, {"title": "Мини Spa - ритуал с массажной свечей", "desc": "Натуральный состав, не содержит воск/парафин. Эффект от использования свечей: разглаживание морщин, интенсивно увлажняют кожу.Способствует устранению шелушения и сухости.", "price": "350 ₽"}]}, {"id": "vip", "label": "ВИП-мастер", "items": [{"title": "Smart-педикюр с покрытием", "desc": "Обработка пяточек и пальчиков с покрытием гель лак. Выполняется с помощью сменных файлов различной абразивности и специальной насадки — smart-диска. *снятие покрытия оплачивается дополнительно", "price": "3 400 ₽"}, {"title": "Smart педикюр без покрытия", "desc": "Обработка пяточек и пальчиков без покрытия. Выполняется с помощью сменных файлов различной абразивности и специальной насадки — smart-диска. *снятие покрытия оплачивается дополнительно", "price": "3 000 ₽"}, {"title": "Express-педикюр с покрытием гель лак (без обработки стоп)", "desc": "Включает в себя придание формы, комбинированная обработка кутикулы, гигиеническая чистка, покрытие гель лак. *снятие покрытия входит в стоимость", "price": "2 800 ₽"}, {"title": "Express-педикюр без покрытия (без обработки стопы)", "desc": "Включает в себя придание формы, комбинированная обработка кутикулы, гигиеническая чистка. *снятие покрытия входит в стоимость", "price": "2 200 ₽"}, {"title": "Японский педикюр без обработки стопы", "desc": "Японский педикюр без обработки стопы – это эстетическая процедура, сосредоточенная на уходе за ногтями и ногами. В процессе используются специальные японские техники, которые помогают придать ногтям идеальную форму и блеск. Также применяются натуральные состава, такие как масла и бальзамы, для увлажнения кожи. Несмотря на отсутствие обработки стоп, процедура обеспечивает ухоженный внешний вид ногтей и дарит ощущение свежести и комфорта. Это идеальный выбор для тех, кто хочет подчеркнуть красоту своих ног, не прибегая к глубокой обработке стоп.", "price": "2 500 ₽"}, {"title": "Японский педикюр с обработкой стопы", "desc": "Японский педикюр – это уникальная процедура, которая сочетает в себе уход за ногами и эстетические моменты. В ходе процедуры проводится глубокая обработка стоп, включая удаление ороговевшей кожи, частичек пыли и загрязнений. Используются натуральные японские средства, такие как экстракты растений и масла, которые питают и увлажняют кожу. Педикюр включает в себя массаж стоп, что способствует расслаблению и улучшению кровообращения. Результатом является не только ухоженный вид ног, но и общее ощущение комфорта и легкости.", "price": "3 200 ₽"}, {"title": "Мужской педикюр с обработкой стопы", "desc": "Мужской педикюр с обработкой стопы – это комплексная процедура, направленная на глубокий уход за ногами. В ходе сеанса выполняется обработка стоп, включая удаление ороговевшей кожи и уход за сухими участками, что обеспечивает гладкость и комфорт. Ногти ног аккуратно подстригаются, придается форма и удаляются кутикулы. Также включен массаж стоп, способствующий расслаблению и улучшению кровообращения. Используемые средства разработаны с учетом мужских потребностей и помогают поддерживать здоровье кожи. Эта процедура идеально подходит для мужчин, желающих заботиться о своих ногах и наслаждаться ощущением легкости и свежести.", "price": "3 100 ₽"}, {"title": "Мужской педикюр без обработки стопы", "desc": "Мужской педикюр без обработки стопы – это услуга, направленная на уход за ногами и ногтями мужчин, без глубокого ухода за стопами. В процессе процедуры ногти аккуратно подстригаются и придаются им ухоженная форма, удаляются кутикулы, а также проводится легкий массаж для расслабления. Используются специальные мужские средства, которые ухаживают за кожей и ногтями, придавая им здоровье и ухоженный вид. Эта процедура идеально подходит для мужчин, стремящихся поддерживать свои ноги в порядке, ценящих комфорт и эстетику без навязчивой обработки стоп.", "price": "2 500 ₽"}, {"title": "Детский педикюр", "desc": "Детский педикюр – это бережная и безопасная процедура, специально разработанная для ухода за нежными ногами детей. В ходе сеанса ногти аккуратно подстригаются и формируются, а кутикулы рассматриваются с особой осторожностью. Педикюр проводится в игровой и непринужденной атмосфере, чтобы малыши чувствовали себя комфортно. Используются только гипоаллергенные и натуральные средства, что гарантирует безопасность для детской кожи. Эта процедура не только помогает поддерживать здоровье ног, но и прививает детям привычку ухаживать за собой с раннего возраста", "price": "1 200 ₽"}, {"title": "Обработка стоп", "desc": "Полная обработка стопы, выполняется с помощью сменных файлов различной абразивности и специальной насадки — smart-диска либо колпачка.", "price": "1 500 ₽"}, {"title": "Мини Spa-ритуал с массажной свечей", "desc": "Натуральный состав, не содержит воск/парафин. Эффект от использования свечей: разглаживание морщин, интенсивно увлажняют кожу.Способствует устранению шелушения и сухости.", "price": "350 ₽"}]}]}, {"id": "podology", "name": "Подология", "subs": [{"id": "all", "label": "Кабинет подолога", "items": [{"title": "Консультация подолога", "desc": "Осмотр стопы и ногтей. Рекомендации в дальнейших действиях", "price": "500 ₽"}, {"title": "Педикюр гигиенический без покрытия", "desc": "В процедуру входит обработка стопы, обработка натоптышей и мозолей. Обработка пальцев - придание правильной формы ногтям, обработка кутикулы и боковых валиков, коррекция вросших ногтей и удаление подногтевых мозолей. Совмещение техник аппаратного и классического педикюра позволит достичь наилучшего результата!", "price": "3 400 ₽"}, {"title": "Педикюр гигиенический с покрытием гель-лак", "desc": "В процедуру входит обработка стопы, обработка натоптышей и мозолей. Обработка пальцев - придание правильной формы ногтям, обработка кутикулы и боковых валиков, коррекция вросших ногтей и удаление подногтевых мозолей, покрытие гель-лаком. Совмещение техник аппаратного и классического педикюра позволит достичь наилучшего результата!", "price": "3 800 ₽"}, {"title": "Обработка пальцев гигиеническая без покрытия", "desc": "Гигиенический экспресс педикюр - это обработка пальцев, придание правильной формы ногтям, обработка кутикулы и боковых валиков, коррекция вросших ногтей и удаление подногтевых мозолей!", "price": "2 700 ₽"}, {"title": "Обработка пальцев гигиеническая с покрытием гель-лак", "desc": "Гигиенический экспресс педикюр - это обработка пальцев, придание правильной формы ногтям, обработка кутикулы и боковых валиков, коррекция вросших ногтей и удаление подногтевых мозолей, покрытие гель-лаком!", "price": "3 100 ₽"}, {"title": "Мужской педикюр гигиенический", "desc": "В процедуру входит обработка стопы, обработка натоптышей и мозолей. Обработка пальцев - придание правильной формы ногтям, обработка кутикулы и боковых валиков, коррекция вросших ногтей и удаление подногтевых мозолей. Совмещение техник аппаратного и классического педикюра позволит достичь наилучшего результата!", "price": "3 600 ₽"}, {"title": "Мужской Express-педикюр", "desc": "Гигиенический Express-педикюр - это обработка пальцев, придание правильной формы ногтям, обработка кутикулы и боковых валиков, коррекция вросших ногтей и удаление подногтевых мозолей!", "price": "3 000 ₽"}, {"title": "Детский Express-педикюр", "desc": "Как часто мамы встречаются с проблемами самостоятельной стрижки ногтей, в следствии чего появляются вросшие ногти и воспаление. Данную проблему можно решить без хирургического вмешательства! Своевременное обращение к специалисту позволит избежать последствий, а так же специалист покажет и расскажет как правильно стричь ногти детям!", "price": "2 000 ₽"}, {"title": "Обработка стоп", "desc": "", "price": "2 300 ₽"}, {"title": "Профилактика стержневой мозоли", "desc": "", "price": "1 500 – 2 500 ₽"}, {"title": "Жидкая тампонада, 1 боковая сторона", "desc": "Установка жидкой тампонады это один из самых простых методов профилактики деформации ногтевой пластины. Это многоцелевая антисептическая паста светового отверждения, которая остаётся пластичной.", "price": "600 – 1 200 ₽"}, {"title": "Зачистка онихолизиса, незначительная часть от свободного края", "desc": "Онихолизис это отхождение ногтевой пластины от ногтевого ложа. Так как между ногтем и кожей образуется пустота, туда попадает влага, а это благоприятная среда для присоединения инфекции. Зачищается пустота фрезами и кусачками, это не больно. Затем назначается лечение для восстановления ногтевой пластины. Сроки и методы лечения зависят от степени отхождения и особенностей вашего организма!", "price": "800 ₽"}, {"title": "Зачистка онихолизиса, 1/3 часть ногтя", "desc": "Онихолизис это отхождение ногтевой пластины от ногтевого ложа. Так как между ногтем и кожей образуется пустота, туда попадает влага, а это благоприятная среда для присоединения инфекции. Зачищается пустота фрезами и кусачками, это не больно. Затем назначается лечение для восстановления ногтевой пластины. Сроки и методы лечения зависят от степени отхождения и особенностей вашего организма!", "price": "1 100 ₽"}, {"title": "Зачистка онихолизиса, 50% ногтя", "desc": "Онихолизис это отхождение ногтевой пластины от ногтевого ложа. Так как между ногтем и кожей образуется пустота, туда попадает влага, а это благоприятная среда для присоединения инфекции. Зачищается пустота фрезами и кусачками, это не больно. Затем назначается лечение для восстановления ногтевой пластины. Сроки и методы лечения зависят от степени отхождения и особенностей вашего организма!", "price": "1 400 ₽"}, {"title": "Протезирование недостающей части ногтя, часть угла ногтя", "desc": "Протезирование ногтей это восстановление поврежденной или отсутствующей части ногтя. Показания для установки искусственного ногтя (протез): онихолизис (отслоение ногтевой пластины от ногтевого ложа), разрушенная часть ногтя в результате травмы, затруднение роста ногтя в длину по причине загрубевшей кожи у свободного края, врастание, скручивание и иная деформация ногтевой пластины. Это НЕ наращивание акригелем", "price": "800 ₽"}, {"title": "Протезирование недостающей части ногтя. 1/3 часть ногтя", "desc": "Протезирование ногтей это восстановление поврежденной или отсутствующей части ногтя. Показания для установки искусственного ногтя (протез): онихолизис (отслоение ногтевой пластины от ногтевого ложа), разрушенная часть ногтя в результате травмы, затруднение роста ногтя в длину по причине загрубевшей кожи у свободного края, врастание, скручивание и иная деформация ногтевой пластины. Это НЕ наращивание акригелем", "price": "1 100 ₽"}, {"title": "Протезирование недостающей части ногтя, 1/2 ногтя", "desc": "Протезирование ногтей это восстановление поврежденной или отсутствующей части ногтя. Показания для установки искусственного ногтя (протез): онихолизис (отслоение ногтевой пластины от ногтевого ложа), разрушенная часть ногтя в результате травмы, затруднение роста ногтя в длину по причине загрубевшей кожи у свободного края, врастание, скручивание и иная деформация ногтевой пластины. Это НЕ наращивание акригелем", "price": "1 400 ₽"}, {"title": "\"Титановая нить\" на 1 ноготь на маленькие пальцы", "desc": "Коррекционная система \"Титановая нить\" одна из самых эффективных систем в ортониксии (врастание, скручивание или деформирование ногтей). Установка системы абсолютно безболезненна и безопасна, подходит для детей! Установка \"титановой нити\" облегчает болезненное состояние с учётом индивидуальных проблем пациента!", "price": "1 000 ₽"}, {"title": "\"Титановая нить\" на 1 ноготь (первый палец)", "desc": "Коррекционная система \"Титановая нить\" одна из самых эффективных систем в ортониксии (врастание, скручивание или деформирование ногтей). Установка системы абсолютно безболезненна и безопасна, подходит для детей! Установка \"титановой нити\" облегчает болезненное состояние с учётом индивидуальных проблем пациента!", "price": "3 500 ₽"}, {"title": "Коррекция вросшего ногтя 1 степень", "desc": "Обработка одного пальца, удаление вросшего сегмента, тампонада, обработка дезинфицирующими средствами", "price": "1 200 ₽"}, {"title": "Коррекция вросшего ногтя 2 степень", "desc": "Обработка одного пальца, удаление вросшего сегмента, тампонада, обработка дезинфицирующими средствами (Врастание с признаками воспаления)", "price": "1 500 ₽"}, {"title": "Коррекция вросшего ногтя 3 степень", "desc": "Обработка одного пальца, удаление вросшего сегмента, тампонада, обработка дезинфицирующими средствами. (Врастание с воспалением и грануляцией)", "price": "2 000 ₽"}]}]}, {"id": "massage", "name": "Массаж тела и лица", "subs": [{"id": "body", "label": "Тело (ведущий мастер)", "items": [{"title": "Балансирующий массаж тела, 30 минут", "desc": "Балансирующий массаж предназначен для расслабления мышц в зонах напряжения и пробуждения «ленивых» мускул. Работа делается с учётом мышечно-фасциальных цепей. Мастер использует различные мануальные техники, точечный и баночный массажи, скребки гуаша и перкуссионный \"револьвер\", тейпирование (доп. услуга). Программа подбирается индивидуально. Процедура подойдёт каждому вне зависимости от возраста. *В продаже есть курсы на 4/8/12 посещений 60/90 минутных со скидкой до 27%", "price": "1 750 ₽"}, {"title": "Лимфодренажный массаж тела, 30 минут", "desc": "Лимфодренажный массаж предназначен для помощи в выведении лишней жидкости и продуктов метаболизма из межклеточного пространства. Нужен при отёчности, ощущении распирания во всём теле или какой-либо части. Важен как этап при снижении веса, при регулярных физических нагрузках на работе и во время тренировок. До и после процедуры для максимального эффекта мы предлагаем чай или воду. Массаж проводится в сопровождении расслабляющей музыки. Каждого, при желании, мастер обучает дыхательной технике для профилактики последующих «застоев». Процедура с пролонгированным эффектом. За 30 минут прорабатывается одна проблемная зона (бёдра/живот/…). Для полного лимфодренажа, чаще всего, необходимы 2-3 процедуры по 60-90 минут.", "price": "1 700 ₽"}, {"title": "Расслабляющий массаж, 50 минут", "desc": "Способствует расслаблению мышц спины и шеи, снятию нервного напряжения, уменьшению раздражительности, улучшению общего самочувствия.", "price": "2 500 ₽"}, {"title": "Балансирующий массаж тела, 60 минут", "desc": "Балансирующий массаж предназначен для расслабления мышц в зонах напряжения и пробуждения «ленивых» мускул. Работа делается с учётом мышечно-фасциальных цепей. Мастер использует различные мануальные техники, точечный и баночный массажи, скребки гуаша и перкуссионный \"револьвер\", тейпирование (доп. услуга). Программа подбирается индивидуально. Процедура подойдёт каждому вне зависимости от возраста. За 60 минут массаж всего тела или глубокая проработка проблемы. *В продаже есть курсы на 4/8/12 посещений со скидкой до 27%", "price": "3 000 ₽"}, {"title": "Лимфодренажный массаж тела, 60 минут", "desc": "Лимфодренажный массаж предназначен для помощи в выведении лишней жидкости и продуктов метаболизма из межклеточного пространства. Нужен при отёчности, ощущении распирания во всём теле или какой-либо части. Важен как этап при снижении веса, при регулярных физических нагрузках на работе и во время тренировок. До и после процедуры для максимального эффекта мы предлагаем чай или воду. Массаж проводится в сопровождении расслабляющей музыки. Каждого, при желании, мастер обучает дыхательной технике для профилактики последующих «застоев». Процедура с пролонгированным эффектом. За 60 минут прорабатывается тело ниже или выше талии. Для полного лимфодренажа, чаще всего, необходимы 2-3 процедуры по 60-90 минут.", "price": "2 900 ₽"}, {"title": "Балансирующий массаж тела, 90 минут", "desc": "Балансирующий массаж предназначен для расслабления мышц в зонах напряжения и пробуждения «ленивых» мускул. Работа делается с учётом мышечно-фасциальных цепей. Мастер использует различные мануальные техники, точечный и баночный массажи, скребки гуаша и перкуссионный \"револьвер\", тейпирование (доп. услуга). Программа подбирается индивидуально. Процедура подойдёт каждому вне зависимости от возраста. За 90 минут прорабатывается всё тело или полный разбор проблемы. *В продаже есть курсы на 4/8/12 посещений со скидкой до 27%", "price": "4 100 ₽"}, {"title": "Лимфодренажный массаж тела, 90 минут", "desc": "Лимфодренажный массаж предназначен для помощи в выведении лишней жидкости и продуктов метаболизма из межклеточного пространства. Нужен при отёчности, ощущении распирания во всём теле или какой-либо части. Важен как этап при снижении веса, при регулярных физических нагрузках на работе и во время тренировок. До и после процедуры для максимального эффекта мы предлагаем чай или воду. Массаж проводится в сопровождении расслабляющей музыки. Каждого, при желании, мастер обучает дыхательной технике для профилактики последующих «застоев». Процедура с пролонгированным эффектом. За 90 минут прорабатывается всё тело или при высокой отёчности углублённая работа проблемных зон. Для полного лимфодренажа, чаще всего, необходимы 2-3 процедуры по 60-90 минут.", "price": "3 900 ₽"}, {"title": "Express массаж, 15 минут", "desc": "", "price": "750 ₽"}, {"title": "Тейпирование", "desc": "", "price": "350 ₽"}, {"title": "Пластический массаж тела, 90 минут", "desc": "", "price": "4 200 ₽"}, {"title": "Пластический массаж тела, 60 минут", "desc": "", "price": "3 500 ₽"}, {"title": "Пластический массаж тела, 30 минут", "desc": "", "price": "2 000 ₽"}, {"title": "Relax массаж", "desc": "", "price": "3 900 ₽"}, {"title": "Relax массаж (пеленание) 90 мин", "desc": "", "price": "4 100 ₽"}]}, {"id": "face", "label": "Лицо (ведущий мастер)", "items": [{"title": "Балансирующий массаж лица, 30 минут", "desc": "Балансирующий массаж лица предназначен для корректировки и профилактики возрастных изменений лица, шеи и зоны декольте. Процедура заключается в проработке всех проблемных зон для улучшения «скольжения» тканей, кровообращения и лимфотока. Запускается активная выработка коллагена и эластина для улучшения тургора кожи. Используется мышечно-фасциальные и буккальные техники, баночный массаж и скребки гуаша. Программа подбирается индивидуально. За 30 минут прорабатывается одна зона и подтягивающий массаж на косметике ECLADO. *В продаже есть курсы на 4/8/12 посещений 60/90 минутных со скидкой до 30%", "price": "2 000 ₽"}, {"title": "Балансирующий массаж лица, 60 минут", "desc": "Балансирующий массаж лица предназначен для корректировки и профилактики возрастных изменений лица, шеи и зоны декольте. Процедура заключается в проработке всех проблемных зон для улучшения «скольжения» тканей, кровообращения и лимфотока. Запускается активная выработка коллагена и эластина для улучшения тургора кожи. Используется мышечно-фасциальные и буккальные техники, баночный массаж и скребки гуаша. Программа подбирается индивидуально. За 60 минут глубоко прорабатывается одна зона или несколько проблем, завершается подтягивающим массажем на косметике ECLADO. *В продаже есть курсы на 4/8/12 посещений 60/90 минутных со скидкой до 30%", "price": "3 300 ₽"}, {"title": "Балансирующий массаж лица с косметикой, 60 минут", "desc": "", "price": "3 600 ₽"}, {"title": "Балансирующий массаж лица, 90 минут", "desc": "Балансирующий массаж лица предназначен для корректировки и профилактики возрастных изменений лица, шеи и зоны декольте. Процедура заключается в проработке всех проблемных зон для улучшения «скольжения» тканей, кровообращения и лимфотока. Запускается активная выработка коллагена и эластина для улучшения тургора кожи. Используется мышечно-фасциальные и буккальные техники, баночный массаж и скребки гуаша. Программа подбирается индивидуально. За 90 минут прорабатывается зона декольте, шея и несколько зон лица, завершается подтягивающим массажем на косметике ECLADO. *В продаже есть курсы на 4/8/12 посещений 60/90 минутных со скидкой до 30%", "price": "4 250 ₽"}, {"title": "Балансирующий массаж лица с косметикой, 90 минут", "desc": "", "price": "4 500 ₽"}]}]}, {"id": "brows", "name": "Брови и ресницы", "subs": [{"id": "brows", "label": "Брови", "items": [{"title": "Оформление бровей", "desc": "Подбор формы, коррекция воск/пинцет, окрашивание бровей", "price": "1 500 ₽"}, {"title": "Окрашивание бровей краской", "desc": "", "price": "800 ₽"}, {"title": "Коррекция бровей", "desc": "", "price": "700 ₽"}, {"title": "Прореживание бровей", "desc": "", "price": "800 ₽"}, {"title": "Ламинирование бровей", "desc": "", "price": "1 500 ₽"}, {"title": "Ламинирование бровей + коррекция / окрашивание", "desc": "", "price": "1 700 ₽"}, {"title": "Ламинирование бровей + окрашивание + коррекция", "desc": "", "price": "2 200 ₽"}, {"title": "Веснушки", "desc": "Порадуйте себя летом, солнечными веснушками", "price": "400 ₽"}, {"title": "Осветление бровей", "desc": "", "price": "300 ₽"}, {"title": "Счастье для бровей", "desc": "", "price": "500 ₽"}, {"title": "Мужское оформление бровей", "desc": "", "price": "1 800 ₽"}, {"title": "Мужская коррекция и прореживание", "desc": "", "price": "1 500 ₽"}, {"title": "Мужская коррекция бровей", "desc": "", "price": "1 000 ₽"}]}, {"id": "lashes", "label": "Ресницы", "items": [{"title": "Ламинирование ресниц с окрашиванием", "desc": "", "price": "2 400 ₽"}, {"title": "Ламинирование ресниц с окрашиванием + Botox", "desc": "", "price": "2 700 ₽"}, {"title": "Ламинирование ресниц без окрашивания", "desc": "", "price": "1 800 ₽"}, {"title": "Ламинирование нижних ресниц", "desc": "", "price": "1 000 ₽"}, {"title": "Окрашивание ресниц", "desc": "", "price": "600 ₽"}]}]}, {"id": "makeup", "name": "Макияж и укладка", "subs": [{"id": "all", "label": "Образы и обучение", "items": [{"title": "Макияж дневной", "desc": "макияж в натуральной гамме, без использования ярких акцентов, без добавления ресниц", "price": "3 000 ₽"}, {"title": "Вечерний макияж", "desc": "", "price": "3 000 ₽"}, {"title": "Макияж для себя с подругой/мамой/сестрой (обучение)", "desc": "На обучении Вы разберете вашу косметичку, специалист расскажет об уходе, подберет косметику, которая Вам будет подходить. Так же Вам будет подарен гайд, где указаны подробно все продукты и как их наносить. Так как восприятие материала у всех разное и скорость выполнения, а мы всегда за результат, поэтому обучение может быть по времени чуть дольше заложенного.", "price": "14 000 ₽"}, {"title": "Макияж для себя индивидуально (обучение)", "desc": "На обучении Вы разберете вашу косметичку, специалист расскажет об уходе, подберет косметику, которая Вам будет подходить. Так же Вам будет подарен гайд, где указаны подробно все продукты и как их наносить. Так как восприятие материала у всех разное и скорость выполнения, а мы всегда за результат, поэтому обучение может быть по времени чуть дольше заложенного.", "price": "8 000 ₽"}, {"title": "Укладка/причёска", "desc": "", "price": "2 000 – 3 000 ₽"}, {"title": "Макияж мужской", "desc": "", "price": "2 000 ₽"}, {"title": "Свадебный образ", "desc": "", "price": "6 500 ₽"}, {"title": "Макияж + укладка", "desc": "", "price": "5 000 ₽"}, {"title": "Макияж", "desc": "", "price": "3 000 ₽"}, {"title": "Ранний выход мастера", "desc": "", "price": "1 000 ₽"}, {"title": "Детский образ", "desc": "", "price": "3 000 ₽"}]}]}, {"id": "promos", "name": "Акции и Brow Day", "subs": [{"id": "all", "label": "Спецпредложения", "items": [{"title": "Комплекс 1. Ламинирование ресниц с окрашиванием + оформление бровей(коррекция и окрашивание)", "desc": "", "price": "3 300 ₽"}, {"title": "Комплекс 2. Ламинирование ресниц с окрашиванием и Ламинирование бровей с окрашиванием + коррекция", "desc": "", "price": "4 100 ₽"}, {"title": "BROW DAY Ламинирование бровей + окрашивание + коррекция(каждый четверг)", "desc": "", "price": "2 000 ₽"}, {"title": "BROW DAY Ламинирование ресниц+Оформление бровей (каждый четверг)", "desc": "Каждый четверг специальная цена на комплекс Включает в себя: - коррекцию бровей и построение архитектуры - окрашивание бровей краской - ламинирование ресниц без окрашивания *не суммируется с другими скидками/акциями", "price": "3 100 ₽"}, {"title": "BROW DAY Коррекция и окрашивание бровей (каждый четверг)", "desc": "Каждый четверг специальная цена на оформление бровей Включает в себя: - подбор цвета и окрашивание бровей - построение формы и коррекция воском/пинцетом *не суммируется с другими скидками/акциями", "price": "1 300 ₽"}, {"title": "Знакомство с мастером массажа, лицо 30 минут", "desc": "Балансирующий массаж лица предназначен для корректировки и профилактики возрастных изменений лица, шеи и зоны декольте. Процедура заключается в проработке всех проблемных зон для улучшения «скольжения» тканей, кровообращения и лимфотока. Запускается активная выработка коллагена и эластина для улучшения тургора кожи. Используется мышечно-фасциальные и буккальные техники, баночный массаж и скребки гуаша. Программа подбирается индивидуально. За 30 минут прорабатывается одна зона и подтягивающий массаж по EClADO. *В продаже есть курсы на 4/8/12 посещений 60/90 минутных со скидкой до 30%", "price": "990 ₽"}, {"title": "Знакомство с мастером массажа, баланс тела 30 минут", "desc": "Балансирующий массаж предназначен для расслабления мышц в зонах напряжения и пробуждения «ленивых» мускул. Работа делается с учётом мышечно-фасциальных цепей. Мастер использует различные мануальные техники, точечный и баночный массажи, скребки гуаша и перкуссионный \"револьвер\", тейпирование (доп. услуга). Программа подбирается индивидуально. Процедура подойдёт каждому вне зависимости от возраста. *В продаже есть курсы на 4/8/12 посещений 60/90 минутных со скидкой до 27%", "price": "990 ₽"}, {"title": "Знакомство с мастером пластический массаж (коррекция фигуры), 30 минут", "desc": "", "price": "990 ₽"}, {"title": "Знакомство с мастером массажа, лимфодренаж тела 30 минут", "desc": "Лимфодренажный массаж предназначен для помощи в выведении лишней жидкости и продуктов метаболизма из межклеточного пространства. Нужен при отёчности, ощущении распирания во всём теле или какой-либо части. Важен как этап при снижении веса, при регулярных физических нагрузках на работе и во время тренировок. До и после процедуры для максимального эффекта мы предлагаем чай или воду. Массаж проводится в сопровождении расслабляющей музыки. Каждого, при желании, мастер обучает дыхательной технике для профилактики последующих «застоев». Процедура с пролонгированным эффектом. За 30 минут прорабатывается одна проблемная зона (бёдра/живот/…). Для полного лимфодренажа, чаще всего, необходимы 2-3 процедуры по 60-90 минут.", "price": "990 ₽"}]}]}], holiday: [{"id": "manicure_ny", "name": "Маникюр (20–31 дек)", "subs": [{"id": "m", "label": "Мастер", "items": [{"title": "Маникюр без покрытия", "desc": "", "price": "1 700 ₽"}, {"title": "Маникюр с уркплением гелем", "desc": "", "price": "2 900 ₽"}, {"title": "Маникюр с покрытием френч\\лунный", "desc": "", "price": "2 800 ₽"}, {"title": "Маникюр с коррекцией наращивания ( Средняя длина)", "desc": "", "price": "3 700 ₽"}, {"title": "Японский маникюр", "desc": "", "price": "2 200 ₽"}, {"title": "Мужской маникюр", "desc": "", "price": "1 800 ₽"}, {"title": "Мужской маникюр с покрытием", "desc": "", "price": "2 500 ₽"}]}, {"id": "top", "label": "ТОП-мастер", "items": [{"title": "Маникюр без покрытия", "desc": "", "price": "1 900 ₽"}, {"title": "Маникюр с покрытием гель-лак", "desc": "", "price": "2 700 ₽"}, {"title": "Маникюр с укреплением гелем", "desc": "", "price": "3 100 ₽"}, {"title": "Маникюр с покрытием френч/лунный", "desc": "", "price": "3 000 ₽"}, {"title": "Японский маникюр", "desc": "", "price": "2 400 ₽"}, {"title": "Детский маникюр(до 10 лет)", "desc": "", "price": "900 ₽"}, {"title": "Мужской маникюр", "desc": "", "price": "2 000 ₽"}, {"title": "Мужской маникюр с покрытием гель-лак", "desc": "", "price": "2 700 ₽"}]}, {"id": "lead", "label": "Ведущий", "items": [{"title": "Маникюр без покрытия", "desc": "", "price": "2 000 ₽"}, {"title": "Маникюр с покрытием", "desc": "", "price": "2 800 ₽"}, {"title": "Маникюр с покрытием Френч/Лунный", "desc": "", "price": "3 000 ₽"}, {"title": "Японский маникюр", "desc": "", "price": "2 500 ₽"}, {"title": "Детский маникюр( до 10 лет)", "desc": "", "price": "1 000 ₽"}, {"title": "Мужской маникюр", "desc": "", "price": "2 100 ₽"}, {"title": "Мужской маникюр с покрытием гель-лак", "desc": "", "price": "2 800 ₽"}, {"title": "Маникюр голые ногти", "desc": "", "price": "3 100 ₽"}]}, {"id": "vip", "label": "ВИП-мастер", "items": [{"title": "Маникюр без покрытия", "desc": "", "price": "2 100 ₽"}, {"title": "Маникюр с покрытием гель-лак", "desc": "", "price": "2 900 ₽"}, {"title": "Маникюр с укреплением гелем", "desc": "", "price": "3 300 ₽"}, {"title": "Мужской маникюр", "desc": "", "price": "2 200 ₽"}, {"title": "Японский маникюр", "desc": "", "price": "2 600 ₽"}, {"title": "Маникюр с коррекцией наращивания", "desc": "", "price": "3 900 ₽"}]}]}, {"id": "pedicure_ny", "name": "Педикюр (20–31 дек)", "subs": [{"id": "m", "label": "Мастер", "items": [{"title": "Smart-педикюр с покрытием", "desc": "", "price": "3 200 ₽"}, {"title": "Smart-педикюр без покрытия", "desc": "", "price": "2 800 ₽"}, {"title": "Express-педикюр с покрытием", "desc": "", "price": "2 600 ₽"}, {"title": "Express-педикюр без покрытия", "desc": "", "price": "2 000 ₽"}, {"title": "Японский педикюр с обработкой стоп", "desc": "", "price": "3 000 ₽"}, {"title": "Японский педикюр без обработки стоп", "desc": "", "price": "2 300 ₽"}, {"title": "Мужской педикюр с обработкой стоп", "desc": "", "price": "2 900 ₽"}, {"title": "Мужской педикюр без обработки стоп", "desc": "", "price": "2 000 ₽"}, {"title": "Обработка стоп", "desc": "", "price": "1 500 ₽"}]}, {"id": "top", "label": "ТОП-мастер", "items": [{"title": "Smart-педикюр с покрытием гель-лак", "desc": "", "price": "3 400 ₽"}, {"title": "Smart-педикюр без покрытием", "desc": "", "price": "3 000 ₽"}, {"title": "Express-педикюр с покрытием ( без обработки стоп)", "desc": "", "price": "2 800 ₽"}, {"title": "Express-педикюр без покрытия ( без обработки стоп)", "desc": "", "price": "2 200 ₽"}, {"title": "Обработка стоп", "desc": "", "price": "1 700 ₽"}]}, {"id": "lead", "label": "Ведущий", "items": [{"title": "Smart-педикюр с покрытием гель-лак", "desc": "", "price": "3 500 ₽"}, {"title": "Smart-педикюр без покрытия", "desc": "", "price": "3 100 ₽"}, {"title": "Express-педикюр с покрытием( без обработки стоп)", "desc": "", "price": "2 900 ₽"}, {"title": "Express-педикюр без покрытия ( без обработки стоп)", "desc": "", "price": "2 300 ₽"}, {"title": "Японский педикюр без обработки стоп", "desc": "", "price": "2 600 ₽"}, {"title": "Японский педикюр с обработкой стоп", "desc": "", "price": "3 300 ₽"}, {"title": "Мужской педикюр с обработкой стоп", "desc": "", "price": "3 200 ₽"}, {"title": "Мужской педикюр без обработки стоп", "desc": "", "price": "2 300 ₽"}, {"title": "Обработка стоп", "desc": "", "price": "1 800 ₽"}]}, {"id": "vip", "label": "ВИП-мастер", "items": [{"title": "Smart-педикюр с покрытием гель-лак", "desc": "", "price": "3 600 ₽"}, {"title": "Smart- педикюр без покрытия", "desc": "", "price": "3 200 ₽"}, {"title": "Express-педикюр без покрытия(без обработки стоп)", "desc": "", "price": "2 400 ₽"}, {"title": "Express- педикюр с покрытием(без обработки стоп)", "desc": "", "price": "3 000 ₽"}, {"title": "Японский педикюр без обработки стоп", "desc": "", "price": "2 700 ₽"}, {"title": "Японский педикюр с обработкой стоп", "desc": "", "price": "3 400 ₽"}, {"title": "Мужской педикюр с обработкой стоп", "desc": "", "price": "3 300 ₽"}, {"title": "Мужской педикюр без обработки стоп", "desc": "", "price": "2 700 ₽"}, {"title": "Обработка стоп", "desc": "", "price": "1 700 ₽"}]}]}, {"id": "brows_ny", "name": "Брови (20–31 дек)", "subs": [{"id": "all", "label": "Брови", "items": [{"title": "Оформление бровей", "desc": "", "price": "1 700 ₽"}, {"title": "Окрашивание бровей краской", "desc": "", "price": "800 ₽"}, {"title": "Коррекция бровей", "desc": "", "price": "900 ₽"}, {"title": "Прореживание", "desc": "", "price": "1 000 ₽"}, {"title": "Ламинирование бровей", "desc": "", "price": "1 700 ₽"}, {"title": "Ламинирование бровей+окрашивание или коррекция", "desc": "", "price": "1 900 ₽"}, {"title": "Ламинирование бровей+окрашивание+коррекция", "desc": "", "price": "2 400 ₽"}, {"title": "Осветление бровей", "desc": "", "price": "500 ₽"}, {"title": "Счастье для бровей", "desc": "", "price": "700 ₽"}]}]}] };
+    const TG = "https://t.me/+79126962634";
+    const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+
+    let mode = "regular", catIdx = 0, subIdx = 0, query = "";
+
+    function flatten(m) {
+      const out = [];
+      DATA[m].forEach(c => c.subs.forEach(s => s.items.forEach(it => {
+        out.push({ ...it, cat: c.name, sub: s.label, multi: c.subs.length > 1, blob: (it.title + " " + it.desc + " " + c.name + " " + s.label).toLowerCase() });
+      })));
+      return out;
+    }
+
+    function render() {
+      const cats = DATA[mode];
+      document.getElementById("catStrip").innerHTML = cats.map((c, i) => {
+        const cnt = c.subs.reduce((a, s) => a + s.items.length, 0);
+        return `<button class="cat-btn ${!query && catIdx === i ? "active" : ""}" data-ci="${i}"><span>${esc(c.name)}</span><span class="c">${cnt}</span></button>`;
+      }).join("");
+
+      const subWrap = document.getElementById("subStrip");
+      const curCat = cats[catIdx] || cats[0];
+      if (!query && curCat.subs.length > 1) {
+        subWrap.style.display = "flex";
+        subWrap.innerHTML = `<span style="font-size:12px; font-weight:700; color:var(--muted); margin-right:6px;">Уровень:</span>` +
+          curCat.subs.map((s, i) => `<button class="sub-btn ${subIdx === i ? "active" : ""}" data-si="${i}">${esc(s.label)} (${s.items.length})</button>`).join("");
+      } else {
+        subWrap.style.display = "none";
+      }
+
+      let list = [];
+      if (query) {
+        const all = flatten(mode);
+        list = all.filter(x => x.blob.includes(query.toLowerCase()));
+        document.getElementById("metaLabel").textContent = "Поиск по прайсу (" + (mode === "regular" ? "базовый" : "20–31 дек") + ")";
+        document.getElementById("metaCount").textContent = `Найдено ${list.length} из ${all.length}`;
+      } else {
+        const sub = curCat.subs[subIdx] || curCat.subs[0];
+        list = sub.items.map(it => ({ ...it, cat: curCat.name, sub: sub.label, multi: curCat.subs.length > 1 }));
+        document.getElementById("metaLabel").textContent = curCat.subs.length > 1 ? `${curCat.name} · ${sub.label}` : curCat.name;
+        document.getElementById("metaCount").textContent = `${list.length} услуг`;
+      }
+
+      const box = document.getElementById("rows");
+      if (!list.length) {
+        box.innerHTML = `<div style="padding:38px 20px; text-align:center; color:var(--muted);">Ничего не найдено по запросу «${esc(query)}»</div>`;
+        return;
+      }
+      box.innerHTML = list.map((it, idx) => {
+        const long = it.desc && it.desc.length > 140;
+        const badge = query ? (it.multi ? `${it.cat} · ${it.sub}` : it.cat) : "";
+        return `
+          <div class="row">
+            <div>
+              ${badge ? `<span class="r-tag">${esc(badge)}</span>` : ""}
+              <h3 class="r-title">${esc(it.title)}</h3>
+              ${it.desc ? `<p class="r-desc ${long ? "cl" : ""}" id="ld-${idx}">${esc(it.desc)}</p>${long ? `<button class="r-more" data-t="ld-${idx}">Подробнее</button>` : ""}` : ""}
+            </div>
+            <div class="r-right">
+              <span class="r-price">${esc(it.price)}</span>
+              <a href="${TG}" target="_blank" rel="noopener" class="btn btn-out btn-sm">Запись</a>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    document.getElementById("modeSwitch").addEventListener("click", e => {
+      const b = e.target.closest("[data-mode]");
+      if (!b) return;
+      mode = b.dataset.mode; catIdx = 0; subIdx = 0;
+      document.querySelectorAll(".mode-btn").forEach(x => x.classList.toggle("active", x === b));
+      render();
+    });
+    document.getElementById("jumpNy").addEventListener("click", () => {
+      mode = "holiday"; catIdx = 0; subIdx = 0; query = "";
+      document.getElementById("q").value = ""; document.getElementById("qClr").classList.remove("show");
+      document.querySelectorAll(".mode-btn").forEach(x => x.classList.toggle("active", x.dataset.mode === "holiday"));
+      render();
+      document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
+    });
+    document.getElementById("openPodo").addEventListener("click", () => {
+      mode = "regular"; catIdx = 2; subIdx = 0; query = "";
+      document.getElementById("q").value = ""; document.getElementById("qClr").classList.remove("show");
+      document.querySelectorAll(".mode-btn").forEach(x => x.classList.toggle("active", x.dataset.mode === "regular"));
+      render();
+      document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
+    });
+    document.getElementById("catStrip").addEventListener("click", e => {
+      const b = e.target.closest("[data-ci]");
+      if (!b) return;
+      catIdx = Number(b.dataset.ci); subIdx = 0; query = "";
+      document.getElementById("q").value = ""; document.getElementById("qClr").classList.remove("show");
+      render();
+    });
+    document.getElementById("subStrip").addEventListener("click", e => {
+      const b = e.target.closest("[data-si]");
+      if (!b) return;
+      subIdx = Number(b.dataset.si); render();
+    });
+    document.getElementById("rows").addEventListener("click", e => {
+      const b = e.target.closest(".r-more");
+      if (!b) return;
+      const p = document.getElementById(b.dataset.t);
+      const cl = p.classList.toggle("cl");
+      b.textContent = cl ? "Подробнее" : "Свернуть";
+    });
+    const qIn = document.getElementById("q"), qClr = document.getElementById("qClr");
+    qIn.addEventListener("input", () => { query = qIn.value.trim(); qClr.classList.toggle("show", !!query); render(); });
+    qClr.addEventListener("click", () => { qIn.value = ""; query = ""; qClr.classList.remove("show"); render(); });
+
+    render();
+  </script>
+</body>
+</html>
